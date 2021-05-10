@@ -1,1 +1,3 @@
-Welcome to the pruebase2e wiki!
+## Se describen los pros y los contras de las herramientas utilizadas 
+* Cypress
+* Kraken
