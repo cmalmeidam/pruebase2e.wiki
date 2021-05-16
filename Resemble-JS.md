@@ -1,9 +1,8 @@
 ## Pros 
-* Es una herramienta muy extensible se puede adaptar a las necesidades facilmente.
+* Es una herramienta muy extensible se puede adaptar a las necesidades fácilmente.
 * Es una librería muy especializada.
 * Se puede instalar y ejecutar rápidamente.
 * Se encuentra documentación fácil.
-* Curva de aprendizaje rápida.
 * Es muy sencillo de usar.
 * Se ejecuta rápidamente. 
 
