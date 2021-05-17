@@ -1,6 +1,9 @@
 ## Ramas repo por semana
+
 * Semana5 => main
 * Semana6 => semana6
+
+Revisar los README.md de cada rama para encontrar las instrucciones.
  
 ## Defectos encontrados
 
