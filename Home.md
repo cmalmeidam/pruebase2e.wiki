@@ -1,3 +1,7 @@
+## Ramas repo por semana
+* Semana5 => main
+* Semana6 => semana6
+ 
 ## Defectos encontrados
 
 [Link de incidencias en Jira](https://team-1618171251165.atlassian.net/jira/software/c/projects/TSDL/issues/)
